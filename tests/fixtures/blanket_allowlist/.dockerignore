@@ -1,0 +1,7 @@
+# deny everything, then allow only what the image needs
+*
+!README.md
+!scripts/check.py
+!Dockerfile
+!docker/**
+!requirements.txt
