@@ -86,7 +86,7 @@ Dockerfile features handled statically:
 
 ## Install
 
-Requires Python 3.9+ and nothing else.
+Requires Python 3.10+ and nothing else.
 
 ```bash
 # straight from GitHub
